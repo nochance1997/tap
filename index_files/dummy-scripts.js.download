@@ -1,0 +1,4 @@
+/**
+ * This file is a dummy script to postpone the loading of the bundled custom script.
+ * It is used to prevent the script initialization from preloading too early during the load room lifecycle.
+ */
